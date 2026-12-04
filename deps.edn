@@ -1,18 +1,18 @@
-{:deps {aleph/aleph {:mvn/version "0.9.8"}
-        com.github.oliyh/martian {:mvn/version "0.2.3"}
-        metosin/muuntaja-cheshire {:mvn/version "0.6.11"}
-        metosin/muuntaja-yaml {:mvn/version "0.6.11"}}
+{:deps {aleph/aleph {:mvn/version "0.9.12"}
+        com.github.oliyh/martian {:mvn/version "0.2.5"}
+        metosin/muuntaja-cheshire {:mvn/version "0.6.12"}
+        metosin/muuntaja-yaml {:mvn/version "0.6.12"}}
 
  :aliases
  {:dev
   {:extra-paths ["env/dev" "dev-resources"]}
   
   :test
-  {:extra-deps {ch.qos.logback/logback-classic {:mvn/version "1.5.32"}
+  {:extra-deps {ch.qos.logback/logback-classic {:mvn/version "1.6.8"}
                 com.monkeyprojects/build {:mvn/version "0.3.1"}
-                com.github.oliyh/martian-test {:mvn/version "0.2.3"}
-                metosin/reitit-ring {:mvn/version "0.10.1"}
-                metosin/reitit-swagger {:mvn/version "0.10.1"}}
+                com.github.oliyh/martian-test {:mvn/version "0.2.5"}
+                metosin/reitit-ring {:mvn/version "0.11.0"}
+                metosin/reitit-swagger {:mvn/version "0.11.0"}}
    :extra-paths ["test"]
    :exec-fn monkey.test/all}
 
@@ -25,7 +25,7 @@
 
   :jar
   {:extra-deps {com.monkeyprojects/build {:mvn/version "0.3.1"}
-                ch.qos.logback/logback-classic {:mvn/version "1.5.32"}}
+                ch.qos.logback/logback-classic {:mvn/version "1.6.8"}}
    :exec-fn monkey.build/jar
    :exec-args {:jar "target/martian-aleph.jar"
                :lib "com.monkeyprojects/martian-aleph"
